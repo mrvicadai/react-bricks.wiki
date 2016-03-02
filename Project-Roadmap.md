@@ -1,5 +1,6 @@
 # Project Roadmap
 
+also available in [Google Sheets](https://docs.google.com/spreadsheets/d/1qlIG_Ekpr1JK1y9x_CvdtfVnorMTRBmGPZfzAugwlAU/edit?usp=sharing)
 ## Phase I
 * wait for each page of bricks to be fully loaded before arranging
 * arrange the bricks based on their height
